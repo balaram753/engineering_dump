@@ -15,6 +15,8 @@
 | Resource | Description |
 | :--- | :--- |
 | [Embedded_.md](./Embedded_.md) | A 12-phase Embedded Systems learning roadmap covering C, DSA, Digital Electronics, Computer Architecture, Microcontrollers & ARM, Communication Protocols, RTOS, Rust, Embedded Rust, Embedded Linux, Tools, and Hands-On Projects. |
+| [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming, OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
+| [VLSI.md](./VLSI.md) | A complete VLSI & Hardware Design roadmap covering the 3 VLSI streams (**Digital**, **Analog**, **Mixed-Signal**) plus **PCB Design** as a separate stream, EDA tools, and projects. |
 
 ### Areas Covered (and Open for Contributions)
 
@@ -24,6 +26,19 @@
 - **Projects** — Hands-on hardware and software project ideas and implementations.
 - **Interview Questions & Placement Prep** — Topic-wise questions, core subject revision, and coding practice for campus placements and technical interviews.
 - **Curated Resources** — Books, documentation links, tools, and study schedules.
+
+---
+
+## Free Student Premiums
+
+Make sure to claim free student developer tools, cloud credits, and software licenses using your student email/ID:
+
+- **[GitHub Student Developer Pack](https://education.github.com/pack)** — Free developer tools, cloud credits, domains, and APIs for students.
+  - **Step-by-step Guide**: [How to Claim GitHub Student Pack Without Selling Your Kidney for APIs](https://medium.com/@balaram777.ch/how-to-claim-github-student-pack-without-selling-your-kidney-for-apis-37ccbae3ab00?sharedUserId=balaram777.ch)
+- **[JetBrains Student Pack](https://www.jetbrains.com/student/)** — Free access to JetBrains IDEs (CLion, RustRover, IntelliJ IDEA, PyCharm, etc.).
+- **[Microsoft Azure for Students](https://azure.microsoft.com/en-gb/free/students/)** — Free Azure credits for students (no credit card required).
+- **[AWS Educate](https://aws.amazon.com/education/awseducate/)** — Free AWS learning resources and cloud credits for students.
+- **[DigitalOcean Student Pack](https://www.digitalocean.com/community/tutorials/how-to-claim-your-free-digitalocean-student-credits)** — Free DigitalOcean hosting credits for students.
 
 ---
 
