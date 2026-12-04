@@ -17,6 +17,8 @@
 | [Embedded_.md](./Embedded_.md) | A 12-phase Embedded Systems learning roadmap covering C, DSA, Digital Electronics, Computer Architecture, Microcontrollers & ARM, Communication Protocols, RTOS, Rust, Embedded Rust, Embedded Linux, Tools, and Hands-On Projects. |
 | [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming, OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
 | [VLSI.md](./VLSI.md) | A complete VLSI & Hardware Design roadmap covering the 3 VLSI streams (**Digital**, **Analog**, **Mixed-Signal**) plus **PCB Design** as a separate stream, EDA tools, and projects. |
+| [code_snippets.md](./code_snippets.md) | Reusable code snippets for **C, C#, Python, Rust, and Bash** covering bitwise ops, pointers, ring buffers, LINQ, async, decorators, ownership/concurrency, and shell scripting. |
+| [5G_wireless.md](./5G_wireless.md) | A 5G & Wireless Communications roadmap covering RF/OFDM foundations, 5G NR PHY/MAC/RRC, 5G Core & Open-RAN, 3GPP 38-series specs, open-source stacks (srsRAN, OAI, Open5GS), and projects. |
 
 ### Areas Covered (and Open for Contributions)
 
