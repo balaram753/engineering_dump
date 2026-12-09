@@ -2,6 +2,8 @@
 
 > A community-driven knowledge dump for ECE and engineering students. A centralized collection of notes, study materials, resources, tutorials, code snippets, projects, interview questions, and placement preparation materials to help students learn, build, and grow together.
 
+**Maintained by [Balaram](https://github.com/balaram753)** · **[Portfolio](https://balaram753.github.io/portfolio.io)** · **[Interactive Embedded Roadmap](./embedded-roadmap/)** *(hosted here)*
+
 ---
 
 ## About
@@ -15,6 +17,7 @@
 | Resource | Description |
 | :--- | :--- |
 | [Embedded_.md](./Embedded_.md) | A 12-phase Embedded Systems learning roadmap covering C, DSA, Digital Electronics, Computer Architecture, Microcontrollers & ARM, Communication Protocols, RTOS, Rust, Embedded Rust, Embedded Linux, Tools, and Hands-On Projects. |
+| [Interactive Embedded Roadmap](./embedded-roadmap/) | Self-hosted interactive mind-map explorer for Embedded Systems Engineering ([live on GitHub Pages](https://balaram753.github.io/engineering_dump-/embedded-roadmap/)). Adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
 | [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming, OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
 | [VLSI.md](./VLSI.md) | A complete VLSI & Hardware Design roadmap covering the 3 VLSI streams (**Digital**, **Analog**, **Mixed-Signal**) plus **PCB Design** as a separate stream, EDA tools, and projects. |
 | [code_snippets.md](./code_snippets.md) | Reusable code snippets for **C, C#, Python, Rust, and Bash** covering bitwise ops, pointers, ring buffers, LINQ, async, decorators, ownership/concurrency, and shell scripting. |
@@ -65,3 +68,16 @@ Contributions from students, hobbyists, and engineers are welcome! You can help 
 ## Community
 
 If you find this repository helpful, consider starring it and sharing it with your classmates and peers. Let's learn, build, and grow together!
+
+---
+
+## Author & Portfolio
+
+- **Portfolio:** [balaram753.github.io/portfolio.io](https://balaram753.github.io/portfolio.io)
+- **GitHub:** [@balaram753](https://github.com/balaram753)
+
+---
+
+## Credits & Attribution
+
+- **Interactive Embedded Systems Roadmap (`embedded-roadmap/`):** Adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) by **Meysam Azad (`m3y54m`)**, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

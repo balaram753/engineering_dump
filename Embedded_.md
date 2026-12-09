@@ -2,6 +2,10 @@
 
 A structured, 12-phase roadmap to becoming a skilled **Embedded Systems Engineer** with strong foundations in **C, Rust, Microcontrollers, ARM Architecture, Communication Protocols, RTOS, and Embedded Linux**.
 
+> **Interactive Visual Roadmap:** Explore the self-hosted interactive mind-map in [embedded-roadmap/](./embedded-roadmap/) ([live on GitHub Pages](https://balaram753.github.io/engineering_dump-/embedded-roadmap/)) — adapted with credit from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) (CC BY-SA 4.0).
+>
+> **Author Portfolio:** [balaram753.github.io/portfolio.io](https://balaram753.github.io/portfolio.io)
+>
 > **Final Goal:** Learn the concepts, write code, work with hardware, and build projects—don't just study theory.
 
 ---
