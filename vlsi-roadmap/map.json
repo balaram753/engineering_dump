@@ -1,0 +1,177 @@
+{
+  "bands": [
+    {
+      "label": "DIGITAL VLSI",
+      "areas": ["DIGITAL"],
+      "clusters": {
+        "digitalCore": {
+          "header": "Digital Electronics",
+          "topics": [
+            ["Logic Gates & CMOS", "required"],
+            ["Combinational & Sequential", "required"],
+            ["FSM Design", "required"],
+            ["Memory Basics", "recommended"]
+          ]
+        },
+        "hdl": {
+          "header": "HDL & RTL Design",
+          "topics": [
+            ["Verilog HDL", "required"],
+            ["SystemVerilog", "required"],
+            ["RTL Synthesis & Constraints", "recommended"]
+          ]
+        },
+        "verification": {
+          "header": "Verification",
+          "topics": [
+            ["Testbenches & SVA", "required"],
+            ["Constrained Random & Coverage", "recommended"],
+            ["UVM Methodology", "possible"]
+          ]
+        },
+        "timing": {
+          "header": "Timing & DFT",
+          "topics": [
+            ["Static Timing Analysis (STA)", "required"],
+            ["Clock Domain Crossing (CDC)", "required"],
+            ["DFT & Scan Chains", "possible"]
+          ]
+        },
+        "physDesign": {
+          "header": "RTL-to-GDSII",
+          "topics": [
+            ["Floorplanning & Power", "recommended"],
+            ["Placement & CTS", "recommended"],
+            ["Routing & DRC / LVS", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "MIXED-SIGNAL (DIGITAL ∩ ANALOG)",
+      "areas": ["DIGITAL", "ANALOG"],
+      "clusters": {
+        "mixedConverters": {
+          "header": "Data Converters",
+          "topics": [
+            ["ADC Architectures", "required"],
+            ["DAC Architectures", "required"],
+            ["Sample & Hold Circuits", "recommended"]
+          ]
+        },
+        "mixedClocking": {
+          "header": "Clocking & References",
+          "topics": [
+            ["Phase-Locked Loops (PLL)", "required"],
+            ["Bandgap References", "recommended"],
+            ["Comparators", "recommended"]
+          ]
+        },
+        "mixedSim": {
+          "header": "Mixed-Signal Flow",
+          "topics": [
+            ["Verilog-AMS & Co-Sim", "recommended"],
+            ["Substrate Noise & Isolation", "possible"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "ANALOG VLSI",
+      "areas": ["ANALOG"],
+      "clusters": {
+        "semiconductors": {
+          "header": "Semiconductor & Transistors",
+          "per": 2,
+          "topics": [
+            ["PN Junctions & Diodes", "required"],
+            ["BJT Fundamentals", "recommended"],
+            ["MOSFET Physics", "required"],
+            ["Small-Signal Models", "required"]
+          ]
+        },
+        "analogCircuits": {
+          "header": "Analog Circuit Design",
+          "per": 2,
+          "topics": [
+            ["Single-Stage Amplifiers", "required"],
+            ["Current Mirrors & Biasing", "required"],
+            ["Differential & Cascode Amps", "required"],
+            ["Op-Amps & Stability", "required"],
+            ["Frequency Response", "recommended"],
+            ["Noise Analysis", "possible"]
+          ]
+        },
+        "analogLayout": {
+          "header": "Analog Layout",
+          "topics": [
+            ["Matching & Common-Centroid", "required"],
+            ["Guard Rings & Latch-Up", "recommended"],
+            ["Parasitic Extraction (PEX)", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "PCB DESIGN (SEPARATE STREAM)",
+      "areas": ["PCB"],
+      "clusters": {
+        "pcb": {
+          "per": 4,
+          "topics": [
+            ["Schematic Capture", "required"],
+            ["Symbols & Footprints", "required"],
+            ["Layer Stackup & Routing", "required"],
+            ["High-Speed & SI / PI", "recommended"],
+            ["Decoupling & EMI / EMC", "recommended"],
+            ["DRC & ERC Checks", "required"],
+            ["Gerber & Manufacturing", "required"],
+            ["KiCad & Altium Designer", "recommended"]
+          ]
+        }
+      }
+    }
+  ],
+  "links": [
+    ["Logic Gates & CMOS", "MOSFET Physics", "CMOS gates are built from complementary NMOS and PMOS transistors"],
+    ["Logic Gates & CMOS", "Combinational & Sequential", "Gates combine into adders, muxes, latches, and flip-flops"],
+    ["Combinational & Sequential", "FSM Design", "Flip-flops and combinational logic form state machines"],
+    ["Combinational & Sequential", "Verilog HDL", "Describe combinational and sequential hardware in RTL"],
+    ["FSM Design", "Verilog HDL", "State machines are a core RTL coding pattern"],
+    ["Verilog HDL", "SystemVerilog", "SystemVerilog extends Verilog for modern design and verification"],
+    ["Verilog HDL", "RTL Synthesis & Constraints", "Synthesizable RTL maps to standard cells under timing constraints"],
+    ["SystemVerilog", "Testbenches & SVA", "Interfaces, assertions, and OOP power modern testbenches"],
+    ["Testbenches & SVA", "Constrained Random & Coverage", "Verify corner cases automatically and measure functional coverage"],
+    ["Constrained Random & Coverage", "UVM Methodology", "Industry-standard reusable verification architecture"],
+    ["RTL Synthesis & Constraints", "Static Timing Analysis (STA)", "SDC constraints drive setup and hold timing verification"],
+    ["Static Timing Analysis (STA)", "Clock Domain Crossing (CDC)", "Async clocks require synchronizers beyond static timing"],
+    ["Static Timing Analysis (STA)", "Placement & CTS", "Clock tree synthesis directly impacts skew and timing slack"],
+    ["Floorplanning & Power", "Placement & CTS", "Macros and power grid must be planned before cell placement"],
+    ["Placement & CTS", "Routing & DRC / LVS", "Placed cells and clock trees are routed and physically verified"],
+    ["MOSFET Physics", "Small-Signal Models", "Linearize transistor equations around the bias point"],
+    ["MOSFET Physics", "Single-Stage Amplifiers", "Common-source, common-gate, and source-follower topologies"],
+    ["Small-Signal Models", "Single-Stage Amplifiers", "Compute gain, input impedance, and output impedance"],
+    ["Single-Stage Amplifiers", "Current Mirrors & Biasing", "Active loads and current sources replace passive resistors"],
+    ["Current Mirrors & Biasing", "Differential & Cascode Amps", "Tail current sources and cascodes boost gain and CMRR"],
+    ["Differential & Cascode Amps", "Op-Amps & Stability", "Two-stage and folded-cascode op-amps build on diff pairs"],
+    ["Frequency Response", "Op-Amps & Stability", "Poles, zeros, and Miller compensation ensure phase margin"],
+    ["Op-Amps & Stability", "ADC Architectures", "Op-amps and comparators are core building blocks in ADCs"],
+    ["Op-Amps & Stability", "DAC Architectures", "Current-steering and R-2R DACs rely on precision analog stages"],
+    ["Comparators", "ADC Architectures", "Flash and SAR ADCs use high-speed latched comparators"],
+    ["Phase-Locked Loops (PLL)", "Clock Domain Crossing (CDC)", "PLLs generate multiple on-chip clock domains"],
+    ["Matching & Common-Centroid", "Differential & Cascode Amps", "Input pairs and current mirrors require tight layout matching"],
+    ["Guard Rings & Latch-Up", "Substrate Noise & Isolation", "Isolate sensitive analog blocks from switching digital noise"],
+    ["Parasitic Extraction (PEX)", "Routing & DRC / LVS", "Post-layout parasitics verify real silicon timing and bandwidth"],
+    ["Schematic Capture", "Symbols & Footprints", "Every schematic symbol maps to a physical PCB footprint"],
+    ["Symbols & Footprints", "Layer Stackup & Routing", "Place footprints on the board and route copper traces"],
+    ["Layer Stackup & Routing", "High-Speed & SI / PI", "Controlled impedance and differential pairs depend on stackup"],
+    ["High-Speed & SI / PI", "Decoupling & EMI / EMC", "Solid ground planes and decoupling tame switching noise"],
+    ["Decoupling & EMI / EMC", "DRC & ERC Checks", "Verify clearances, rules, and electrical connectivity"],
+    ["DRC & ERC Checks", "Gerber & Manufacturing", "Export clean Gerbers, drill files, and BOM for fabrication"],
+    ["KiCad & Altium Designer", "Schematic Capture", "Capture schematics and lay out boards in EDA tools"]
+  ],
+  "groups": {},
+  "offMap": [],
+  "readme": {}
+}
+

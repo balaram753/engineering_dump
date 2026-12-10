@@ -2,6 +2,8 @@
 
 A structured roadmap for ECE students covering the **3 core VLSI streams — Digital, Analog, and Mixed-Signal** — along with **PCB Design** as a separate hardware engineering stream.
 
+> **Interactive Visual Roadmap:** Explore the self-hosted interactive map in [vlsi-roadmap/](./vlsi-roadmap/) (UI adapted with credit from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap), CC BY-SA 4.0).
+>
 > **Final Goal:** Master semiconductor & circuit fundamentals, HDL/verification/timing or analog/mixed-signal design, industry EDA tools, and build portfolio-ready chip/board projects.
 
 ---

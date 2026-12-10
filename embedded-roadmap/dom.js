@@ -8,8 +8,8 @@ export const TITLE = 'Embedded Systems Engineering Roadmap';
 export const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 export const CREDITS = {
-  author: 'Meysam Parvizi',
-  repo: 'github.com/m3y54m/Embedded-Engineering-Roadmap',
+  author: 'Meysam',
+  repo: 'github.com/balaram753/engineering_dump',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
 };
