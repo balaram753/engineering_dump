@@ -5,10 +5,8 @@ import { IMPORTANCE, TITLE, areaDots, areaLabel, h, plural } from './dom.js';
 
 const SOURCES = [
   'README.md',
-  '../README.md',
-  'https://raw.githubusercontent.com/m3y54m/Embedded-Engineering-Roadmap/master/README.md',
 ];
-const REPO_URL = 'https://github.com/m3y54m/Embedded-Engineering-Roadmap';
+const REPO_URL = 'https://github.com/balaram753/engineering_dump';
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const narrowScreen = window.matchMedia('(max-width: 960px)');
 
@@ -597,7 +595,7 @@ function applyTheme(theme) {
 async function loadMarkdown() {
   for (const source of SOURCES) {
     try {
-      const response = await fetch(source, { cache: 'no-cache' });
+      const response = await fetch(source, { cache: 'default' });
       if (!response.ok) continue;
       const text = await response.text();
       if (text.includes(`# ${TITLE}`)) return text;
@@ -610,21 +608,15 @@ async function loadMarkdown() {
 
 async function loadMap() {
   try {
-    const response = await fetch('map.json', { cache: 'no-cache' });
+    const response = await fetch('map.json', { cache: 'default' });
     return response.ok ? await response.json() : null;
   } catch {
     return null;
   }
 }
 
-// Revision and date, written by CI next to the deployed site; absent in local previews.
 async function loadBuild() {
-  try {
-    const response = await fetch('build.json', { cache: 'no-cache' });
-    return response.ok ? await response.json() : null;
-  } catch {
-    return null;
-  }
+  return null;
 }
 
 function isTyping(el) {
@@ -637,27 +629,23 @@ function wireGlobal() {
     store('roadmap-theme', next);
     applyTheme(next);
   });
-  for (const tab of els.tabs) tab.addEventListener('click', () => setView(tab.dataset.view));
+  for (const tab of els.tabs) tab.addEventListener('click', () => {
+    if (tab.dataset.view === 'list' && !els.outline.childElementCount) buildOutline();
+    setView(tab.dataset.view);
+  });
   document.getElementById('print').addEventListener('click', () => window.print());
-  // The PDF and PNG are rendered by CI next to the deployed site; local previews don't have them.
   const download = document.getElementById('download');
-  for (const link of download.querySelectorAll('[data-download]')) {
-    fetch(link.getAttribute('href'), { method: 'HEAD', cache: 'no-cache' })
-      .then((response) => {
-        link.hidden = !response.ok;
-        if (response.ok) download.hidden = false;
-      }, () => {});
-    link.addEventListener('click', () => { download.open = false; });
+  if (download) {
+    document.addEventListener('pointerdown', (e) => {
+      if (download.open && !download.contains(e.target)) download.open = false;
+    });
+    download.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !download.open) return;
+      e.stopPropagation();
+      download.open = false;
+      download.querySelector('summary').focus();
+    });
   }
-  document.addEventListener('pointerdown', (e) => {
-    if (download.open && !download.contains(e.target)) download.open = false;
-  });
-  download.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape' || !download.open) return;
-    e.stopPropagation();
-    download.open = false;
-    download.querySelector('summary').focus();
-  });
   // Printing always produces the diagram, whatever view is open.
   let viewBeforePrint = null;
   window.addEventListener('beforeprint', () => {
@@ -711,13 +699,17 @@ async function init() {
       onSelect: (topic) => navigate(topic, { reveal: true }),
     });
   }
-  buildOutline();
+  const initialView = store('roadmap-view') || 'map';
+  if (initialView === 'list') buildOutline();
+  else (window.requestIdleCallback || ((fn) => setTimeout(fn, 50)))(() => {
+    if (!els.outline.childElementCount) buildOutline();
+  });
   buildIndex();
   wireSearch();
   wireGlobal();
   els.status.hidden = true;
   routeFromHash();
-  setView(store('roadmap-view') || 'map');
+  setView(initialView);
 }
 
 init();
