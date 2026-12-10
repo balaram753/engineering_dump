@@ -115,9 +115,9 @@ export function buildLayout(plan) {
     titleY: 49,
     footer,
     areas: {
-      DIGITAL: { x: areaX, y: digTop, w: areaW, h: crossBottom - digTop },
-      ANALOG: { x: areaX, y: crossTop, w: areaW, h: analogEnd - crossTop },
-      PCB: pcbRect,
+      SOFTWARE: { x: areaX, y: digTop, w: areaW, h: crossBottom - digTop },
+      HARDWARE: { x: areaX, y: crossTop, w: areaW, h: analogEnd - crossTop },
+      'SOFT SKILLS': pcbRect,
     },
     cross: { x: areaX, y: crossTop, w: areaW, h: crossBottom - crossTop },
     bands: [
