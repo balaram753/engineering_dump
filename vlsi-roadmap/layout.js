@@ -122,7 +122,7 @@ export function buildLayout(plan) {
     cross: { x: areaX, y: crossTop, w: areaW, h: crossBottom - crossTop },
     bands: [
       { label: 'DIGITAL VLSI', cls: 'sw', y0: digTop, y1: crossTop },
-      { label: 'MIXED-SIGNAL (DIGITAL ∩ ANALOG)', cls: 'both', y0: crossTop, y1: crossBottom },
+      { label: 'MIXED-SIGNAL', cls: 'both', y0: crossTop, y1: crossBottom },
       { label: 'ANALOG VLSI', cls: 'hw', y0: crossBottom, y1: analogEnd },
       { label: 'PCB DESIGN', cls: 'ss', y0: pcbTop, y1: pcbEnd },
     ],
