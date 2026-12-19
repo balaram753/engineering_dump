@@ -33,7 +33,7 @@ function splitInTwo(text) {
   return best;
 }
 
-export function createMapView({ root, plan, data, build, onSelect, onHover }) {
+export function createMapView({ root, plan, data, build, onSelect, onHover, onBandHover }) {
   const layout = buildLayout(plan);
   const state = { selected: null, hover: null, hoverBox: null, importance: new Set(), showAll: false, view: null, drag: null };
   const boxEls = new Map();
@@ -202,7 +202,22 @@ export function createMapView({ root, plan, data, build, onSelect, onHover }) {
   rect(ss, { rx: AREA_RADIUS, class: 'area-line ss' }, layers.outlines);
 
   // Band names run down the left margin; every band reads as one area or a cross-section.
+  const bandHighlights = [];
   for (const band of layout.bands) {
+    const bandItems = layout.items.filter((it) => it.kind === 'box' && it.box && it.y >= band.y0 && it.y <= band.y1);
+    const bandTopics = [...new Set(bandItems.flatMap((it) => it.box.topics))];
+    const bandBox = { x: sw.x, y: band.y0, w: sw.w, h: band.y1 - band.y0 };
+    const hit = rect(bandBox, { rx: AREA_RADIUS, class: 'band-hit' }, layers.areas);
+    const hl = rect(bandBox, { rx: AREA_RADIUS, class: `band-highlight ${band.cls}` }, layers.outlines);
+    bandHighlights.push({ band, hl, topics: bandTopics });
+    hit.addEventListener('pointerenter', () => {
+      hl.classList.add('hovered');
+      if (onBandHover) onBandHover({ label: band.label, cls: band.cls, topics: bandTopics });
+    });
+    hit.addEventListener('pointerleave', () => {
+      hl.classList.remove('hovered');
+      if (onBandHover) onBandHover(null);
+    });
     const cy = (band.y0 + band.y1) / 2;
     const t = svg('text', {
       x: 0, y: 0, class: `band-label ${band.cls}`, 'text-anchor': 'middle', 'dominant-baseline': 'central',

@@ -375,6 +375,21 @@ function renderPanel(node) {
   panel.append(resources(node));
 }
 
+function renderBandPanel(band) {
+  const panel = els.panel;
+  panel.replaceChildren();
+  const totalResources = band.topics.reduce((sum, t) => sum + t.resources.length, 0);
+  panel.append(h('header', { class: 'panel-head' },
+    h('h2', { class: 'panel-title' }, band.label),
+    h('div', { class: 'meta' },
+      h('span', { class: 'pill' }, plural(band.topics.length, 'topic')),
+      h('span', { class: 'pill' }, plural(totalResources, 'resource')))));
+  panel.append(section('Topics in this section', topicChips(band.topics)));
+  for (const t of band.topics) {
+    if (t.description.length) panel.append(section(t.title, description(t.description)));
+  }
+}
+
 function rerenderPanel() {
   const top = els.panel.scrollTop;
   renderPanel(state.selected);
@@ -699,6 +714,9 @@ async function init() {
       onSelect: (topic) => navigate(topic, { reveal: true }),
       onHover: (topic) => {
         if (!narrowScreen.matches) renderPanel(topic || state.selected || state.data.root);
+      },
+      onBandHover: (band) => {
+        if (!narrowScreen.matches) band ? renderBandPanel(band) : renderPanel(state.selected || state.data.root);
       },
     });
   }
