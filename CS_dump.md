@@ -27,14 +27,14 @@ A structured, 12-phase roadmap for CSE students covering **Programming, DSA, Cor
 
 ## Phase 1: Programming Fundamentals
 
-- [ ] Pick a Primary Language (C++, Java, or Python)
+- [ ] Pick a Primary Language (C++, Java, Python, or Rust)
 - [ ] Variables, Data Types & Type Casting
 - [ ] Operators, Conditionals & Loops
 - [ ] Functions & Recursion
 - [ ] Arrays, Strings & Matrices
-- [ ] Pointers & References (C/C++)
-- [ ] Memory Management (Stack vs Heap, Dynamic Allocation)
-- [ ] Standard Template Library (STL) / Collections Framework
+- [ ] Pointers & References (C/C++) or Ownership & Borrowing (Rust)
+- [ ] Memory Management (Stack vs Heap, Dynamic Allocation / Lifetimes)
+- [ ] Standard Library (STL / Collections / Cargo & Crates)
 - [ ] File I/O & Exception Handling
 - [ ] Clean Code & Debugging Practices
 
@@ -193,52 +193,79 @@ A structured, 12-phase roadmap for CSE students covering **Programming, DSA, Cor
 
 ## Recommended Learning Resources
 
-*(Curated with resources from [aaryan2134/Engineering-Resources](https://github.com/aaryan2134/Engineering-Resources))*
+### Rust Programming
+- [The Rust Programming Language (Official Book)](https://doc.rust-lang.org/book/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [Rustlings (Interactive Exercises)](https://github.com/rust-lang/rustlings)
+- [Rust Documentation (DevDocs)](https://devdocs.io/rust/)
 
 ### Programming, DSA & Competitive Programming
 - [Harvard CS50x](https://cs50.harvard.edu)
+- [MIT OCW 6.006: Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/)
+- [MIT OCW 6.046J: Design and Analysis of Algorithms](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/)
+- [Stanford CS107: Programming Paradigms](https://see.stanford.edu/Course/CS107)
+- [Stanford CS106A: Programming Methodology (Java)](https://see.stanford.edu/Course/CS106A)
 - [Data Structures Playlist (mycodeschool)](https://www.youtube.com/playlist?list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
 - [Algorithms Playlist (Abdul Bari)](https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O)
 - [VisuAlgo (DSA Visualiser)](https://visualgo.net/en)
 - [Python Tutor (C/C++/Python/Java Code Visualiser)](https://pythontutor.com/cpp.html#mode=edit)
 - [Learn C++ In Depth (The Cherno)](https://www.youtube.com/watch?v=18c3MTX0PK0&list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
 - [C++ Documentation (DevDocs)](https://devdocs.io/cpp/)
+- [C Programming (TutorialsPoint)](https://www.tutorialspoint.com/cprogramming/index.htm)
 - [CP-Algorithms](https://cp-algorithms.web.app/index.html)
 - [CSES Problem Set](https://cses.fi/problemset/)
 - [Graphs Series (Striver)](https://youtube.com/playlist?list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw)
 - [Dynamic Programming (Aditya Verma)](https://youtube.com/playlist?list=PL_z_8CaSLPWekqhdCPmFohncHwz8TY2Go)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/)
 
 ### Object-Oriented Programming (OOP)
 - [OOP in Java (Kunal Kushwaha)](https://www.youtube.com/watch?v=BSVKUk58K6U&list=PL9gnSGHSqcno1G3XjUbwzXHL8_EttOuKk)
 - [OOP in C++ (CodeHelp by Babbar)](https://www.youtube.com/watch?v=i_5pvt7ag7E&list=PLDzeHZWIZsTqouGFa8IyE8K-5hbtAppCC)
 - [OOP in Python (CodeWithHarry)](https://www.youtube.com/watch?v=fpdwRofNMeQ&list=PLu0W_9lII9ahfRrhFcoB-4lpp9YaBmdCP)
 
-### Core CS Subjects (OS, COA, CN, TOC, Compilers)
+### Core CS Subjects & GATE Prep (OS, DBMS, CN, COA, TOC, Compilers)
 - [Operating Systems (Neso Academy - English)](https://youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O)
 - [Operating Systems (Gate Smashers - Hindi)](https://youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p)
+- [Operating Systems (Ravindrababu Ravula)](https://www.youtube.com/playlist?list=PLEbnTDJUr_If_BnzJkkN_J0Tl3iXTL8vq)
 - [OS Last Minute Notes (GFG)](https://www.geeksforgeeks.org/last-minute-notes-operating-systems/)
+- [OS Interview Questions (InterviewBit)](https://www.interviewbit.com/operating-system-interview-questions/)
+- [Intro to SQL: Querying & Managing Data (Khan Academy)](https://www.khanacademy.org/computing/computer-programming/sql)
+- [SQL Fiddle (Practice SQL Online)](http://sqlfiddle.com/#!4)
 - [Computer Networks (Neso Academy)](https://youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx)
 - [Computer Networks (Gate Smashers)](https://youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_)
+- [Computer Networks (Ravindrababu Ravula)](https://www.youtube.com/playlist?list=PLEbnTDJUr_IegfoqO4iPnPYQui46QqT0j)
+- [Cisco Packet Tracer (Network Simulator)](https://www.netacad.com/courses/packet-tracer)
 - [Computer Organization & Architecture (Neso Academy)](https://www.youtube.com/playlist?list=PLBlnK6fEyqRgLLlzdgiTUKULKJPYc0A4q)
 - [Computer Organization & Architecture (Gate Smashers)](https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX)
+- [MIT OCW 6.042J: Mathematics for Computer Science](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/)
 - [Theory of Computation (Neso Academy)](https://www.youtube.com/playlist?list=PLBlnK6fEyqRgp46KUv4ZY69yXmpwKOIev)
+- [Theory of Computation (Ravindrababu Ravula)](https://www.youtube.com/playlist?list=PLEbnTDJUr_IdM___FmDFBJBz0zCsOFxfK)
 - [Compiler Design (Neso Academy)](https://www.youtube.com/playlist?list=PLBlnK6fEyqRjT3oJxFXRgjPNzeS-LFY-q)
+- [Knowledge GATE (YouTube)](https://www.youtube.com/channel/UCA6yfpYhy5sWMjRGOT-OAIQ)
+- [Scaler Topics (CS & Interview Guides)](https://www.scaler.com/topics/)
+- [GATE PYQs (Ravindrababu Ravula)](https://pyq.ravindrababuravula.com/)
+- [Visual Paradigm (Online UML Diagrams)](https://online.visual-paradigm.com/)
 
 ### Web, Git, Linux & DevOps
+- [freeCodeCamp (Full-Stack Projects & Curriculum)](https://www.freecodecamp.org)
+- [Intro to HTML/CSS (Khan Academy)](https://www.khanacademy.org/computing/computer-programming/html-css)
 - [Git for Beginners](https://www.youtube.com/playlist?list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK)
 - [Git and GitHub Crash Course](https://www.youtube.com/watch?v=apGV9Kg7ics)
 - [Linux Command Line Tutorial](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As)
 - [Shell Scripting Tutorial](https://www.youtube.com/watch?v=cQepf9fY6cE&list=PLS1QulWo1RIYmaxcEqw5JhK3b-6rgdWO_)
 - [React Full Course (freeCodeCamp)](https://www.youtube.com/watch?v=bMknfKXIFA8)
 - [Node.js Full Course](https://www.youtube.com/watch?v=VrQgmNY96wo)
+- [Django Tutorial (The Net Ninja)](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ib4HsrXEYpQnTOTZE1x0uc)
 - [DevOps Bootcamp (Kunal Kushwaha)](https://www.youtube.com/playlist?list=PL9gnSGHSqcnoqBXdMwUTRod4Gi3eac2Ak)
 - [freeCodeCamp DevOps Engineering Course](https://www.youtube.com/watch?v=j5Zsa_eOXeY)
 
-### Machine Learning & Cybersecurity (Electives)
+### Machine Learning, AI & Cybersecurity (Electives)
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/ml-intro)
 - [Stanford CS229 Machine Learning (Andrew Ng)](https://see.stanford.edu/Course/CS229)
+- [Deep Learning Specialization (Coursera)](https://www.coursera.org/specializations/deep-learning)
 - [PicoCTF](https://picoctf.org/)
 - [TryHackMe](https://tryhackme.com/about)
+- [Cybersecurity Common Foundations](./CSE/CyberSecurity/Common/README.md)
 
 ---
 

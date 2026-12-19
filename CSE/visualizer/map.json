@@ -1,0 +1,169 @@
+{
+  "bands": [
+    {
+      "label": "CORE CSE FOUNDATIONS",
+      "areas": ["CORE"],
+      "clusters": {
+        "csLang": {
+          "header": "Languages & OOP",
+          "topics": [
+            ["C & C++", "required"],
+            ["Python", "required"],
+            ["Java", "recommended"],
+            ["Rust", "recommended"]
+          ]
+        },
+        "csDsa": {
+          "header": "DSA & Problem Solving",
+          "topics": [
+            ["Data Structures", "required"],
+            ["Algorithms & DP", "required"],
+            ["Competitive Programming", "recommended"]
+          ]
+        },
+        "csCore": {
+          "header": "Core CS Subjects",
+          "topics": [
+            ["Operating Systems", "required"],
+            ["DBMS & SQL", "required"],
+            ["Computer Networks", "required"],
+            ["COA & Compilers", "recommended"]
+          ]
+        },
+        "csMath": {
+          "header": "Math & Foundations",
+          "topics": [
+            ["Discrete Mathematics", "required"],
+            ["Linear Algebra & Stats", "recommended"]
+          ]
+        },
+        "csTools": {
+          "header": "Developer Tools",
+          "topics": [
+            ["Git & GitHub", "required"],
+            ["Linux & Bash", "required"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "SOFTWARE ENGINEERING & CLOUD",
+      "areas": ["CORE", "SPEC"],
+      "clusters": {
+        "csSoftware": {
+          "header": "Software Engineering",
+          "topics": [
+            ["SDLC & Agile", "required"],
+            ["System Design (LLD / HLD)", "required"],
+            ["Testing & CI / CD", "recommended"]
+          ]
+        },
+        "csFullStack": {
+          "header": "Full Stack Development",
+          "per": 2,
+          "topics": [
+            ["HTML, CSS & TypeScript", "required"],
+            ["React / Next.js", "required"],
+            ["Node.js / Django / Spring", "required"],
+            ["REST, GraphQL & Auth", "required"]
+          ]
+        },
+        "csCloud": {
+          "header": "Cloud Computing",
+          "topics": [
+            ["AWS, Azure & GCP", "required"],
+            ["Docker & Kubernetes", "required"],
+            ["DevOps & Terraform", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "AI, DATA & CYBER SECURITY",
+      "areas": ["SPEC"],
+      "clusters": {
+        "csAiMl": {
+          "header": "AI & Machine Learning",
+          "per": 2,
+          "topics": [
+            ["Supervised & Unsupervised ML", "required"],
+            ["Deep Learning & Neural Nets", "required"],
+            ["NLP & LLMs", "recommended"],
+            ["Computer Vision", "recommended"]
+          ]
+        },
+        "csDataSci": {
+          "header": "Data Science",
+          "per": 2,
+          "topics": [
+            ["Pandas, NumPy & EDA", "required"],
+            ["Statistical Modeling", "required"],
+            ["Big Data (Spark / Kafka)", "recommended"],
+            ["Data Visualization (BI)", "recommended"]
+          ]
+        },
+        "csCyber": {
+          "header": "Cyber Security",
+          "topics": [
+            ["Security Common & Crypto", "required"],
+            ["Ethical Hacking & OWASP", "required"],
+            ["Network Defense & DFIR", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "EMERGING & DOMAIN TRACKS",
+      "areas": ["EMERGING"],
+      "clusters": {
+        "csEmerging": {
+          "per": 4,
+          "topics": [
+            ["IoT & Embedded Systems", "recommended"],
+            ["Edge Computing & MQTT", "possible"],
+            ["Blockchain & Smart Contracts", "recommended"],
+            ["Web3 & Cryptography", "possible"],
+            ["Game Dev (Unity / Unreal)", "recommended"],
+            ["AR / VR & 3D Graphics", "possible"],
+            ["Business Systems (CSBS)", "possible"],
+            ["Enterprise IT & Analytics", "possible"]
+          ]
+        }
+      }
+    }
+  ],
+  "links": [
+    ["C & C++", "Data Structures", "C++ STL and pointers are staples for DSA and competitive programming"],
+    ["Python", "Pandas, NumPy & EDA", "Python is the primary language for Data Science and ML"],
+    ["Python", "Supervised & Unsupervised ML", "Scikit-Learn and PyTorch run on Python"],
+    ["Rust", "Operating Systems", "Rust's ownership model is widely used for systems and OS kernels"],
+    ["Data Structures", "Algorithms & DP", "Trees, graphs, and hash maps power dynamic programming and graph algorithms"],
+    ["Algorithms & DP", "Competitive Programming", "Master complexity and patterns for contests and coding interviews"],
+    ["Linear Algebra & Stats", "Supervised & Unsupervised ML", "Vectors, matrices, and probability underpin ML models"],
+    ["Linear Algebra & Stats", "Statistical Modeling", "Hypothesis testing, regression, and distributions drive Data Science"],
+    ["DBMS & SQL", "Pandas, NumPy & EDA", "SQL and DataFrames are complementary tools for querying data"],
+    ["DBMS & SQL", "REST, GraphQL & Auth", "Backend APIs persist and query application state in databases"],
+    ["Computer Networks", "Security Common & Crypto", "Packet flow and protocols are mandatory for cybersecurity"],
+    ["Computer Networks", "IoT & Embedded Systems", "IoT devices communicate over Wi-Fi, BLE, LoRa, and IP networks"],
+    ["Linux & Bash", "Docker & Kubernetes", "Containers are built on Linux namespaces, cgroups, and shell tooling"],
+    ["Git & GitHub", "Testing & CI / CD", "Automated test and deploy pipelines trigger on Git commits and PRs"],
+    ["SDLC & Agile", "System Design (LLD / HLD)", "Large-scale software engineering pairs process with architecture"],
+    ["HTML, CSS & TypeScript", "React / Next.js", "Modern component-based frontends build on TypeScript and CSS"],
+    ["React / Next.js", "REST, GraphQL & Auth", "Frontends consume authenticated backend APIs"],
+    ["Node.js / Django / Spring", "REST, GraphQL & Auth", "Backend frameworks expose APIs and enforce auth"],
+    ["Docker & Kubernetes", "DevOps & Terraform", "Infrastructure as Code provisions clusters for containerized workloads"],
+    ["AWS, Azure & GCP", "Big Data (Spark / Kafka)", "Cloud platforms host distributed data pipelines"],
+    ["Supervised & Unsupervised ML", "Deep Learning & Neural Nets", "Neural networks extend classical ML to unstructured data"],
+    ["Deep Learning & Neural Nets", "NLP & LLMs", "Transformers and attention power modern language models"],
+    ["Deep Learning & Neural Nets", "Computer Vision", "CNNs and Vision Transformers power image/video understanding"],
+    ["Security Common & Crypto", "Ethical Hacking & OWASP", "Apply networking and crypto basics to web and system pentesting"],
+    ["Security Common & Crypto", "Blockchain & Smart Contracts", "Public-key crypto and hashing secure distributed ledgers"],
+    ["IoT & Embedded Systems", "Edge Computing & MQTT", "Edge nodes process sensor telemetry and publish via MQTT"],
+    ["Game Dev (Unity / Unreal)", "AR / VR & 3D Graphics", "Real-time 3D engines power both games and spatial AR/VR apps"],
+    ["Business Systems (CSBS)", "Enterprise IT & Analytics", "CSBS bridges software engineering with business operations"]
+  ],
+  "groups": {},
+  "offMap": [],
+  "readme": {}
+}
+

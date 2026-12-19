@@ -2,7 +2,7 @@
 
 > A community-driven knowledge dump for ECE and engineering students. A centralized collection of notes, study materials, resources, tutorials, code snippets, projects, interview questions, and placement preparation materials to help students learn, build, and grow together.
 
-**Maintained by [Balaram](https://github.com/balaram753)** · **[Portfolio](https://balaram753.github.io/portfolio.io)** · **[Interactive Embedded Roadmap](https://balaram753.github.io/engineering_dump/embedded-roadmap/)** · **[Interactive VLSI Roadmap](https://balaram753.github.io/engineering_dump/vlsi-roadmap/)** · **[Interactive Cybersecurity Common](https://balaram753.github.io/engineering_dump/CSE/CyberSecurity/Common/visualizer/)**
+**Maintained by [Balaram](https://github.com/balaram753)** · **[Portfolio](https://balaram753.github.io/portfolio.io)** · **[Interactive Embedded Roadmap](https://balaram753.github.io/engineering_dump/embedded-roadmap/)** · **[Interactive VLSI Roadmap](https://balaram753.github.io/engineering_dump/vlsi-roadmap/)** · **[Interactive CSE Roadmap](https://balaram753.github.io/engineering_dump/CSE/visualizer/)** · **[Interactive Cybersecurity Common](https://balaram753.github.io/engineering_dump/CSE/CyberSecurity/Common/visualizer/)**
 
 ---
 
@@ -18,7 +18,9 @@
 | :--- | :--- |
 | [Embedded_.md](./Embedded_.md) | A 12-phase Embedded Systems learning roadmap covering C, DSA, Digital Electronics, Computer Architecture, Microcontrollers & ARM, Communication Protocols, RTOS, Rust, Embedded Rust, Embedded Linux, Tools, and Hands-On Projects. |
 | [Interactive Embedded Roadmap](./embedded-roadmap/) | Self-hosted interactive mind-map explorer for Embedded Systems Engineering ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/embedded-roadmap/)). Adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
-| [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming, OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
+| [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming (C++, Python, Java, Rust), OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
+| [CSE Specializations](./CSE/README.md) | Roadmaps for all 10 B.Tech CSE specializations: AI & ML, Data Science, Cyber Security, Cloud Computing, IoT, Full Stack, Blockchain, Game Dev & AR/VR, Business Systems, and Software Engineering. |
+| [Interactive CSE Roadmap](./CSE/visualizer/) | Self-hosted interactive visual explorer for **Core CSE & All 10 Specializations** ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/CSE/visualizer/)). |
 | [CSE → CyberSecurity → Common](./CSE/CyberSecurity/Common/README.md) | Universal Cybersecurity foundations roadmap common across all security roles (Red Team, Blue Team/SOC, AppSec, Cloud Sec, DFIR, GRC). |
 | [Interactive Cybersecurity Common](./CSE/CyberSecurity/Common/visualizer/) | Self-hosted interactive visual explorer for **Cybersecurity Common Foundations** ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/CSE/CyberSecurity/Common/visualizer/)) — UI adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
 | [VLSI.md](./VLSI.md) | A complete VLSI & Hardware Design roadmap covering the 3 VLSI streams (**Digital**, **Analog**, **Mixed-Signal**) plus **PCB Design** as a separate stream, EDA tools, and projects. |
