@@ -186,7 +186,7 @@ A structured, 12-phase roadmap for CSE students covering **Programming, DSA, Cor
 - [ ] **Databases:** URL Shortener or Rate Limiter with Redis + SQL
 - [ ] **Specialization Track (Pick One):**
   - Machine Learning / AI (Python, NumPy, Pandas, Scikit-Learn, PyTorch)
-  - Cybersecurity (Networking, Linux, Web Security, CTFs)
+  - [Cybersecurity — Common Foundations](./CSE/CyberSecurity/Common/README.md) (Networking, Linux/Windows, Crypto, IAM, OWASP, Logging & Labs)
   - Cloud & DevOps (Dockerized microservices with CI/CD)
 
 ---

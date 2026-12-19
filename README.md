@@ -2,7 +2,7 @@
 
 > A community-driven knowledge dump for ECE and engineering students. A centralized collection of notes, study materials, resources, tutorials, code snippets, projects, interview questions, and placement preparation materials to help students learn, build, and grow together.
 
-**Maintained by [Balaram](https://github.com/balaram753)** · **[Portfolio](https://balaram753.github.io/portfolio.io)** · **[Interactive Embedded Roadmap](https://balaram753.github.io/engineering_dump/embedded-roadmap/)** · **[Interactive VLSI Roadmap](https://balaram753.github.io/engineering_dump/vlsi-roadmap/)**
+**Maintained by [Balaram](https://github.com/balaram753)** · **[Portfolio](https://balaram753.github.io/portfolio.io)** · **[Interactive Embedded Roadmap](https://balaram753.github.io/engineering_dump/embedded-roadmap/)** · **[Interactive VLSI Roadmap](https://balaram753.github.io/engineering_dump/vlsi-roadmap/)** · **[Interactive Cybersecurity Common](https://balaram753.github.io/engineering_dump/CSE/CyberSecurity/Common/visualizer/)**
 
 ---
 
@@ -19,6 +19,8 @@
 | [Embedded_.md](./Embedded_.md) | A 12-phase Embedded Systems learning roadmap covering C, DSA, Digital Electronics, Computer Architecture, Microcontrollers & ARM, Communication Protocols, RTOS, Rust, Embedded Rust, Embedded Linux, Tools, and Hands-On Projects. |
 | [Interactive Embedded Roadmap](./embedded-roadmap/) | Self-hosted interactive mind-map explorer for Embedded Systems Engineering ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/embedded-roadmap/)). Adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
 | [CS_dump.md](./CS_dump.md) | A 12-phase Computer Science & Engineering (CSE) roadmap covering Programming, OOP, DSA, Competitive Programming, OS, DBMS, Computer Networks, System Design, Full-Stack Development, DevOps, and Projects. |
+| [CSE → CyberSecurity → Common](./CSE/CyberSecurity/Common/README.md) | Universal Cybersecurity foundations roadmap common across all security roles (Red Team, Blue Team/SOC, AppSec, Cloud Sec, DFIR, GRC). |
+| [Interactive Cybersecurity Common](./CSE/CyberSecurity/Common/visualizer/) | Self-hosted interactive visual explorer for **Cybersecurity Common Foundations** ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/CSE/CyberSecurity/Common/visualizer/)) — UI adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
 | [VLSI.md](./VLSI.md) | A complete VLSI & Hardware Design roadmap covering the 3 VLSI streams (**Digital**, **Analog**, **Mixed-Signal**) plus **PCB Design** as a separate stream, EDA tools, and projects. |
 | [Interactive VLSI Roadmap](./vlsi-roadmap/) | Self-hosted interactive visual explorer for **VLSI & Hardware Design** ([live on GitHub Pages](https://balaram753.github.io/engineering_dump/vlsi-roadmap/)) covering Digital, Analog, Mixed-Signal & PCB Design — UI adapted from [m3y54m/Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) under CC BY-SA 4.0. |
 | [code_snippets.md](./code_snippets.md) | Reusable code snippets for **C, C#, Python, Rust, and Bash** covering bitwise ops, pointers, ring buffers, LINQ, async, decorators, ownership/concurrency, and shell scripting. |

@@ -1,0 +1,166 @@
+{
+  "bands": [
+    {
+      "label": "SYSTEMS & NETWORKING",
+      "areas": ["SYSTEMS"],
+      "clusters": {
+        "osCli": {
+          "header": "OS & Command Line",
+          "topics": [
+            ["Linux Fundamentals & CLI", "required"],
+            ["Windows Internals & Registry", "required"],
+            ["Active Directory Basics", "recommended"],
+            ["Virtualization & VMs", "required"]
+          ]
+        },
+        "networking": {
+          "header": "Computer Networking",
+          "topics": [
+            ["OSI & TCP/IP Models", "required"],
+            ["IPv4 / Subnetting & DNS", "required"],
+            ["Core Protocols & Ports", "required"],
+            ["Firewalls, NAT & VPNs", "recommended"]
+          ]
+        },
+        "packets": {
+          "header": "Packet & Traffic Analysis",
+          "topics": [
+            ["Wireshark & tcpdump", "required"],
+            ["Network Diagnostics (nmap/curl)", "required"]
+          ]
+        },
+        "webBasics": {
+          "header": "Web & HTTP Basics",
+          "topics": [
+            ["HTTP Requests & Headers", "required"],
+            ["Cookies, Sessions & CORS", "required"]
+          ]
+        },
+        "logging": {
+          "header": "Logging & Monitoring",
+          "topics": [
+            ["Linux & Windows Event Logs", "required"],
+            ["SIEM & Log Correlation", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "CORE SECURITY & CRYPTO",
+      "areas": ["SYSTEMS", "SECURITY"],
+      "clusters": {
+        "secCore": {
+          "header": "Security Principles",
+          "topics": [
+            ["CIA Triad & AAA", "required"],
+            ["Least Privilege & Zero Trust", "required"],
+            ["Risk, Threats & CVSS", "recommended"]
+          ]
+        },
+        "crypto": {
+          "header": "Cryptography",
+          "per": 2,
+          "topics": [
+            ["Hashing & Salting", "required"],
+            ["Symmetric (AES / ChaCha20)", "required"],
+            ["Asymmetric (RSA / ECC)", "required"],
+            ["PKI, X.509 & TLS", "required"]
+          ]
+        },
+        "iam": {
+          "header": "Identity & Auth",
+          "topics": [
+            ["RBAC, ABAC & MFA", "required"],
+            ["OAuth 2.0, OIDC & SAML", "recommended"],
+            ["Kerberos & JWT", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "APPSEC, THREATS & IR",
+      "areas": ["SECURITY"],
+      "clusters": {
+        "owasp": {
+          "header": "Web & App Security",
+          "per": 2,
+          "topics": [
+            ["OWASP Top 10", "required"],
+            ["Broken Access Control & IDOR", "required"],
+            ["SQLi & Command Injection", "required"],
+            ["XSS, CSRF & CSP", "required"],
+            ["Burp Suite & Proxy Intercept", "recommended"],
+            ["Secure Coding Basics", "recommended"]
+          ]
+        },
+        "frameworks": {
+          "header": "Threat Frameworks",
+          "topics": [
+            ["MITRE ATT&CK Matrix", "required"],
+            ["Cyber Kill Chain & NIST CSF", "recommended"]
+          ]
+        },
+        "incident": {
+          "header": "Incident Response",
+          "topics": [
+            ["IOCs vs IOAs", "recommended"],
+            ["IR Lifecycle & Triage", "recommended"]
+          ]
+        }
+      }
+    },
+    {
+      "label": "SCRIPTING & LAB PRACTICE",
+      "areas": ["PRACTICE"],
+      "clusters": {
+        "practice": {
+          "per": 4,
+          "topics": [
+            ["Python for Security", "required"],
+            ["Bash Scripting", "required"],
+            ["PowerShell", "recommended"],
+            ["Git & Version Control", "required"],
+            ["Home Lab (Kali / Ubuntu)", "required"],
+            ["TryHackMe & Hack The Box", "required"],
+            ["PicoCTF & OverTheWire", "recommended"],
+            ["PortSwigger Web Academy", "recommended"]
+          ]
+        }
+      }
+    }
+  ],
+  "links": [
+    ["Linux Fundamentals & CLI", "Bash Scripting", "Shell scripting automates Linux administration and security checks"],
+    ["Linux Fundamentals & CLI", "Linux & Windows Event Logs", "Auth and system logs live under /var/log in Linux"],
+    ["Windows Internals & Registry", "Active Directory Basics", "Windows enterprise networks rely on Active Directory"],
+    ["Windows Internals & Registry", "PowerShell", "PowerShell queries Windows services, registry, and event logs"],
+    ["Active Directory Basics", "Kerberos & JWT", "Active Directory authentication uses Kerberos tickets"],
+    ["OSI & TCP/IP Models", "IPv4 / Subnetting & DNS", "Addressing and name resolution operate at Network and Application layers"],
+    ["IPv4 / Subnetting & DNS", "Core Protocols & Ports", "Knowing common ports is essential for both defense and enumeration"],
+    ["Core Protocols & Ports", "Wireshark & tcpdump", "Inspect live protocol handshakes and packet payloads"],
+    ["Core Protocols & Ports", "Network Diagnostics (nmap/curl)", "Probe open ports and test service responses"],
+    ["Firewalls, NAT & VPNs", "Least Privilege & Zero Trust", "Network segmentation enforces least privilege"],
+    ["HTTP Requests & Headers", "Cookies, Sessions & CORS", "Web authentication and browser security rely on headers and cookies"],
+    ["HTTP Requests & Headers", "Burp Suite & Proxy Intercept", "Intercept and modify HTTP requests in a proxy"],
+    ["Cookies, Sessions & CORS", "XSS, CSRF & CSP", "Session cookies and origins are primary targets of client-side attacks"],
+    ["CIA Triad & AAA", "Hashing & Salting", "Hashing protects integrity; encryption protects confidentiality"],
+    ["Hashing & Salting", "Symmetric (AES / ChaCha20)", "Distinguish one-way hashing from reversible encryption"],
+    ["Symmetric (AES / ChaCha20)", "Asymmetric (RSA / ECC)", "TLS uses asymmetric crypto to exchange symmetric session keys"],
+    ["Asymmetric (RSA / ECC)", "PKI, X.509 & TLS", "Certificates bind public keys to verified identities"],
+    ["PKI, X.509 & TLS", "OAuth 2.0, OIDC & SAML", "Federated identity protocols rely on signed tokens and TLS"],
+    ["RBAC, ABAC & MFA", "Broken Access Control & IDOR", "Missing authorization checks cause IDOR and privilege escalation"],
+    ["OWASP Top 10", "SQLi & Command Injection", "Injection flaws remain core web and API vulnerabilities"],
+    ["OWASP Top 10", "XSS, CSRF & CSP", "Client-side vulnerabilities in the OWASP Top 10"],
+    ["Linux & Windows Event Logs", "SIEM & Log Correlation", "SIEM platforms aggregate host and network logs for detection"],
+    ["SIEM & Log Correlation", "MITRE ATT&CK Matrix", "Detection rules map attacker behaviors to ATT&CK techniques"],
+    ["MITRE ATT&CK Matrix", "IOCs vs IOAs", "ATT&CK captures adversary behaviors (IOAs) beyond static IOCs"],
+    ["IOCs vs IOAs", "IR Lifecycle & Triage", "Indicators drive detection, containment, and eradication"],
+    ["Virtualization & VMs", "Home Lab (Kali / Ubuntu)", "Practice safely inside isolated virtual machines"],
+    ["Home Lab (Kali / Ubuntu)", "TryHackMe & Hack The Box", "Apply OS, networking, and web skills in guided labs"],
+    ["Burp Suite & Proxy Intercept", "PortSwigger Web Academy", "Hands-on labs for every OWASP Top 10 vulnerability"]
+  ],
+  "groups": {},
+  "offMap": [],
+  "readme": {}
+}
+

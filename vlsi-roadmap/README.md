@@ -10,19 +10,19 @@ Core digital logic and CMOS gate-level foundations required before writing RTL o
 
 Number systems, Boolean algebra, K-maps, and CMOS inverter characteristics (VTC, noise margins, dynamic and static power).
 
-- 🎞️ [Digital and Analog Electronics Playlist](https://www.youtube.com/watch?v=qhjj6WG7Rgc&list=PLwjK_iyK4LLArUHRm3SvPLT0XWlVhpl4h) - Core digital logic and analog foundations
+- [🎞️ Digital and Analog Electronics Playlist](https://www.youtube.com/watch?v=qhjj6WG7Rgc&list=PLwjK_iyK4LLArUHRm3SvPLT0XWlVhpl4h) - Core digital logic and analog foundations
 
 ### Combinational & Sequential
 
 Multiplexers, demultiplexers, encoders, decoders, adders, comparators, latches vs. flip-flops (SR, JK, D, T), setup/hold time, and metastability.
 
-- 🔗 [HDLBits Digital Logic Practice](https://hdlbits.01xz.net/) - Interactive Verilog & digital logic exercises
+- [🔗 HDLBits Digital Logic Practice](https://hdlbits.01xz.net/) - Interactive Verilog & digital logic exercises
 
 ### FSM Design
 
 Mealy and Moore finite state machines, state encoding (binary, one-hot, Gray), and glitch-free state transitions.
 
-- 🔗 [HDLBits FSM Problems](https://hdlbits.01xz.net/wiki/Problem_sets) - Hands-on FSM coding problems
+- [🔗 HDLBits FSM Problems](https://hdlbits.01xz.net/wiki/Problem_sets) - Hands-on FSM coding problems
 
 ### Memory Basics
 
@@ -36,20 +36,20 @@ Hardware description languages used to model, simulate, and synthesize digital s
 
 Gate-level, dataflow, and behavioral modeling; `wire` vs. `reg`; blocking (`=`) vs. non-blocking (`<=`) assignments; parameterized modules and `generate` blocks.
 
-- 🔗 [HDLBits Verilog Practice](https://hdlbits.01xz.net/) - Interactive browser-based Verilog problems
-- 🔗 [EDA Playground](https://www.edaplayground.com/) - Free online Verilog & SystemVerilog simulator
+- [🔗 HDLBits Verilog Practice](https://hdlbits.01xz.net/) - Interactive browser-based Verilog problems
+- [🔗 EDA Playground](https://www.edaplayground.com/) - Free online Verilog & SystemVerilog simulator
 
 ### SystemVerilog
 
 Modern design and verification extensions: `logic`, `enum`, `struct`, interfaces, modports, `always_comb`/`always_ff`, dynamic arrays, and OOP classes.
 
-- 🔗 [EDA Playground](https://www.edaplayground.com/) - Run SystemVerilog simulations in the browser
+- [🔗 EDA Playground](https://www.edaplayground.com/) - Run SystemVerilog simulations in the browser
 
 ### RTL Synthesis & Constraints
 
 Writing synthesizable RTL, avoiding unintended latches, and authoring Synopsys Design Constraints (SDC) for clock definitions and I/O delays.
 
-- 🔗 [Yosys Open Synthesis Suite](https://yosyshq.net/yosys/) - Open-source RTL synthesis framework
+- [🔗 Yosys Open Synthesis Suite](https://yosyshq.net/yosys/) - Open-source RTL synthesis framework
 
 ## Verification
 
@@ -99,7 +99,7 @@ Standard cell placement, congestion minimization, and Clock Tree Synthesis (CTS)
 
 Global and detailed routing, antenna effect fixing, Design Rule Check (DRC), and Layout Versus Schematic (LVS) verification.
 
-- 🔗 [OpenLane (Open-Source RTL-to-GDSII)](https://github.com/The-OpenROAD-Project/OpenLane) - Automated open-source RTL-to-GDSII flow
+- [🔗 OpenLane (Open-Source RTL-to-GDSII)](https://github.com/The-OpenROAD-Project/OpenLane) - Automated open-source RTL-to-GDSII flow
 
 ## Data Converters
 
@@ -153,7 +153,7 @@ Device physics and transistor models forming the foundation of analog IC design.
 
 Built-in potential, depletion region, forward/reverse bias, Zener/Schottky diodes, and junction capacitance.
 
-- 🎞️ [Introduction to Electronics](https://youtube.com/playlist?list=PLTFMW-rP7fuqMiK174et4SKbbMKd4VjdU) - Diode and semiconductor basics
+- [🎞️ Introduction to Electronics](https://youtube.com/playlist?list=PLTFMW-rP7fuqMiK174et4SKbbMKd4VjdU) - Diode and semiconductor basics
 
 ### BJT Fundamentals
 
@@ -163,7 +163,7 @@ NPN/PNP operation, active/saturation/cutoff regions, Early effect, and hybrid-pi
 
 NMOS and PMOS operation, threshold voltage, cutoff/triode/saturation regions, channel-length modulation, and short-channel effects.
 
-- 🎞️ [MicroElectronics Course (NPTEL)](https://www.youtube.com/watch?v=366BVdmcUxk&list=PLLy_2iUCG87C-GS7B4vJ37Iz3fevmYU1h) - Transistor physics and microelectronic circuits
+- [🎞️ MicroElectronics Course (NPTEL)](https://www.youtube.com/watch?v=366BVdmcUxk&list=PLLy_2iUCG87C-GS7B4vJ37Iz3fevmYU1h) - Transistor physics and microelectronic circuits
 
 ### Small-Signal Models
 
@@ -249,5 +249,5 @@ Exporting Gerber files, NC drill files, pick-and-place CPL, and Bill of Material
 
 Industry and open-source PCB EDA workflows for schematic capture, 3D board inspection, and layout.
 
-- 🔗 [KiCad Official Website](https://www.kicad.org/) - Open-source cross-platform EDA suite for PCB design
+- [🔗 KiCad Official Website](https://www.kicad.org/) - Open-source cross-platform EDA suite for PCB design
 
