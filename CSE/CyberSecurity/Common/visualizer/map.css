@@ -378,6 +378,18 @@
   stroke-width: 2.2;
 }
 
+.box.hovered .box-bg {
+  stroke: var(--accent);
+  stroke-width: 3.2;
+  filter: brightness(1.12) drop-shadow(0 0 8px color-mix(in srgb, var(--accent) 55%, transparent));
+}
+
+.box.header.hovered .header-bg {
+  fill: color-mix(in srgb, var(--accent) 22%, transparent);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
 .header-bg {
   fill: transparent;
   transition: fill 0.15s;

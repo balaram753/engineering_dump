@@ -697,6 +697,9 @@ async function init() {
       data: state.data,
       build: state.build,
       onSelect: (topic) => navigate(topic, { reveal: true }),
+      onHover: (topic) => {
+        if (!narrowScreen.matches) renderPanel(topic || state.selected || state.data.root);
+      },
     });
   }
   const initialView = store('roadmap-view') || 'map';

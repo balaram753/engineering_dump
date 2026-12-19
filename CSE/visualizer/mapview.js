@@ -33,9 +33,9 @@ function splitInTwo(text) {
   return best;
 }
 
-export function createMapView({ root, plan, data, build, onSelect }) {
+export function createMapView({ root, plan, data, build, onSelect, onHover }) {
   const layout = buildLayout(plan);
-  const state = { selected: null, hover: null, importance: new Set(), showAll: false, view: null, drag: null };
+  const state = { selected: null, hover: null, hoverBox: null, importance: new Set(), showAll: false, view: null, drag: null };
   const boxEls = new Map();
   const rectOf = new Map();
   const legendParts = [];
@@ -337,7 +337,9 @@ export function createMapView({ root, plan, data, build, onSelect }) {
   const tip = h('div', { class: 'tooltip', hidden: true });
   function hover(topic, box = null, e = null) {
     state.hover = topic;
+    state.hoverBox = box;
     drawLinks();
+    if (onHover) onHover(topic);
     if (!topic || !e) {
       tip.hidden = true;
       return;
@@ -417,6 +419,7 @@ export function createMapView({ root, plan, data, build, onSelect }) {
     chart.classList.toggle('has-focus', Boolean(state.hover));
     for (const [box, el] of boxEls) {
       el.g.classList.toggle('lit', lit.has(box));
+      el.g.classList.toggle('hovered', Boolean(state.hoverBox) && box === state.hoverBox);
       el.g.classList.toggle('selected', Boolean(state.selected) && box.topics.includes(state.selected));
     }
   }
